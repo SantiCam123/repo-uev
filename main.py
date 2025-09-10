@@ -6,5 +6,3 @@ def saludar():
 
 if __name__ == "__main__":
     saludar()
-
-# Fin del archivo main.py
